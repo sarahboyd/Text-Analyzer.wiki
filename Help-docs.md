@@ -1,5 +1,3 @@
-# Welcome to the Text-Analyzer wiki!
-
 Here's a bit of a how-to, if any other help is needed please contact me.
 ___
 ### How to analyze a text file:
